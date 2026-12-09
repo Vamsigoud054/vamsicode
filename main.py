@@ -1,4 +1,5 @@
-from mypackage.digital import get_digi,add_digital
+from mypackage.digital import add_digital
+from mypackage.digital import get_digi
 from mypackage.hr import get_hr,add_hr
 from mypackage.tech import get_tech,add_tech
 

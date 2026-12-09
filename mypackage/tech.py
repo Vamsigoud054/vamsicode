@@ -16,4 +16,4 @@ def add_tech():
 
     data = {"name":name,"skill":skill,"gender":gender,"exp":exp}
     tech.append(data)
-    return f"{name} added to Tech Zone Succesfully"
+    return f" {name} added to Tech Zone Succesfully"
